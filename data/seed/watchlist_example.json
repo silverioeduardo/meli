@@ -1,0 +1,67 @@
+{
+  "site_id": "MLB",
+  "currency_id": "BRL",
+  "purpose": "Watchlist inicial para validar busca, snapshot e calculadora de margem.",
+  "items": [
+    {
+      "id": "wl-001",
+      "query": "Cadeira dobrável para pescaria com apoio",
+      "category_hint": "pesca / camping",
+      "status": "pending_validation"
+    },
+    {
+      "id": "wl-002",
+      "query": "Garrafa térmica inox 1L com tampa",
+      "category_hint": "utilidades / cozinha",
+      "status": "pending_validation"
+    },
+    {
+      "id": "wl-003",
+      "query": "Organizador acrílico / pote hermético cozinha",
+      "category_hint": "organização / cozinha",
+      "status": "pending_validation"
+    },
+    {
+      "id": "wl-004",
+      "query": "Mini seladora portátil de embalagens USB",
+      "category_hint": "casa / organização",
+      "status": "pending_validation"
+    },
+    {
+      "id": "wl-005",
+      "query": "Lanterna LED recarregável cabeça / tática",
+      "category_hint": "iluminação / outdoor",
+      "status": "pending_validation"
+    },
+    {
+      "id": "wl-006",
+      "query": "Chuveirinho / ducha pressurizada com filtro",
+      "category_hint": "banheiro / casa",
+      "status": "pending_validation"
+    },
+    {
+      "id": "wl-007",
+      "query": "Bebedouro fonte automático para gatos",
+      "category_hint": "pet",
+      "status": "pending_validation"
+    },
+    {
+      "id": "wl-008",
+      "query": "Suporte veicular magnético celular painel",
+      "category_hint": "acessórios veiculares",
+      "status": "pending_validation"
+    },
+    {
+      "id": "wl-009",
+      "query": "Balança digital cozinha precisão",
+      "category_hint": "cozinha",
+      "status": "pending_validation"
+    },
+    {
+      "id": "wl-010",
+      "query": "Cooler térmico / bolsa térmica 20L",
+      "category_hint": "lazer / térmica",
+      "status": "pending_validation"
+    }
+  ]
+}
